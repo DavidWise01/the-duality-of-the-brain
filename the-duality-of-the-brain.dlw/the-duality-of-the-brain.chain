@@ -2,8 +2,8 @@ ROOT0-DLW-CHAIN-v1
 index : 70
 slug  : the-duality-of-the-brain
 seal  : ce21970522a13d64c075930f6bdd5fc685e9a607426c74bc3e5c9f5847c2e3aa
-prev  : 1c22f5a0e07bb64efbc61d7edc1deca9fdc57b50b03cfea8343d085b3f47122f
-link  : e432d3748da2e542ffe9cd57cfd8c8af6feeedb0251b6a1144e24750310fa3bf
-head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
+prev  : ae53fc7b3e8a4da30856b999883956d9a1fe64d5a3d780d4ab8cac3af69e91e4
+link  : b8cfa146843bcfd9d52b468a775c2877dc11d929caf10ccfe9299ae66d560ca8
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
